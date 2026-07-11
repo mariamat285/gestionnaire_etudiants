@@ -7,7 +7,7 @@ def initialiser_log(nom_classe):
         os.makedirs("data/logs")
     chemin_log = f"data/logs/{nom_classe}.log"
     return chemin_log
-#-------------------ECRIRE LOG-----------------------#
+#-------------------------ECRIRE LOG-----------------------#
 def ecrire_log(chemin_log, niveau, message):
     horodatage = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     ligne = f"[{horodatage}] [{niveau}] {message}\n"
@@ -16,10 +16,10 @@ def ecrire_log(chemin_log, niveau, message):
             fichier.write(ligne)
     except Exception as e:
         print(f"Erreur log : {e}")
-#---------------LOG INFO-----------------------------#
+#---------------------LOG INFO-----------------------------#
 def log_info(chemin_log, message):
     ecrire_log(chemin_log, "INFO", message)
-#---------------LOG ERREUR-----------------------------#
+#-------------------LOG ERREUR-----------------------------#
 def log_erreur(chemin_log, message):
     ecrire_log(chemin_log, "ERREUR", message)
 
