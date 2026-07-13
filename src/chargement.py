@@ -13,8 +13,8 @@ def  charger_config(nom_classe):
 def  charger_etudiants(nom_classe):
     try:
         with open(f"data/{nom_classe}/etudiants.json", "r", encoding="UTF-8") as fichier:
-            config_etudiants = json.load(fichier)
-        return config_etudiants
+            liste_etudiants = json.load(fichier)
+        return liste_etudiants
     except Exception as e:
         print(f"Erreur {e}")
         return []
